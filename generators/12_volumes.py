@@ -37,7 +37,8 @@ def main():
 
     ajoute(1, "FAOSTAT élevage", "CSV", "Public", lignes_csv(raw / "faostat_elevage_cameroun.csv"))
     ajoute(2, "FAOSTAT prix producteurs", "CSV", "Public", lignes_csv(raw / "faostat_prix_cameroun.csv"))
-    wahis = [pd.read_csv(f, encoding="utf-8-sig", dtype=str) for f in sorted(raw.glob("wahis_quantitatif*.csv"))]
+    fichiers_wahis = sorted(raw.glob("wahis_quantitatif*.csv")) + sorted((gen / "wahis").glob("wahis_quantitatif*.csv"))  # exports réels + fichier simulé
+    wahis = [pd.read_csv(f, encoding="utf-8-sig", dtype=str) for f in fichiers_wahis]
     ajoute(3, "WAHIS foyers de maladies", "CSV", "Public", len(pd.concat(wahis).drop_duplicates()) if wahis else 0)
     ch = RACINE / cfg["cheptel"]["sortie"]
     ajoute(4, "Cheptel par exploitation", "PostgreSQL", "Généré",

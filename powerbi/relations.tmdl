@@ -1,0 +1,213 @@
+createOrReplace
+
+	relationship rel_v_cheptel_mensuel_d_mois
+		fromColumn: 'bi v_cheptel_mensuel'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_cheptel_mensuel_d_region
+		fromColumn: 'bi v_cheptel_mensuel'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_cheptel_mensuel_d_espece
+		fromColumn: 'bi v_cheptel_mensuel'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_cheptel_annuel_d_region
+		fromColumn: 'bi v_cheptel_annuel'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_cheptel_annuel_d_espece
+		fromColumn: 'bi v_cheptel_annuel'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_cheptel_annuel_d_annee
+		fromColumn: 'bi v_cheptel_annuel'.annee
+		toColumn: 'd_annee'.annee
+
+	relationship rel_v_couverture_vaccinale_region_d_mois
+		fromColumn: 'bi v_couverture_vaccinale_region'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_couverture_vaccinale_region_d_region
+		fromColumn: 'bi v_couverture_vaccinale_region'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_production_mensuelle_d_mois
+		fromColumn: 'bi v_production_mensuelle'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_production_mensuelle_d_region
+		fromColumn: 'bi v_production_mensuelle'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_vente_mensuelle_d_mois
+		fromColumn: 'bi v_vente_mensuelle'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_vente_mensuelle_d_region
+		fromColumn: 'bi v_vente_mensuelle'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_vente_mensuelle_d_espece
+		fromColumn: 'bi v_vente_mensuelle'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_releve_prix_mensuel_d_mois
+		fromColumn: 'bi v_releve_prix_mensuel'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_releve_prix_mensuel_d_region
+		fromColumn: 'bi v_releve_prix_mensuel'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_releve_prix_mensuel_d_espece
+		fromColumn: 'bi v_releve_prix_mensuel'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_abattage_mensuel_d_mois
+		fromColumn: 'bi v_abattage_mensuel'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_abattage_mensuel_d_region
+		fromColumn: 'bi v_abattage_mensuel'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_abattage_mensuel_d_espece
+		fromColumn: 'bi v_abattage_mensuel'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_foyers_semestre_d_region
+		fromColumn: 'bi v_foyers_semestre'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_foyers_semestre_d_espece
+		fromColumn: 'bi v_foyers_semestre'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_foyers_semestre_d_annee
+		fromColumn: 'bi v_foyers_semestre'.annee
+		toColumn: 'd_annee'.annee
+
+	relationship rel_v_interventions_mensuelles_d_mois
+		fromColumn: 'bi v_interventions_mensuelles'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_interventions_mensuelles_d_region
+		fromColumn: 'bi v_interventions_mensuelles'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_interventions_mensuelles_d_espece
+		fromColumn: 'bi v_interventions_mensuelles'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_morbidite_mensuelle_d_mois
+		fromColumn: 'bi v_morbidite_mensuelle'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_morbidite_mensuelle_d_region
+		fromColumn: 'bi v_morbidite_mensuelle'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_morbidite_mensuelle_d_espece
+		fromColumn: 'bi v_morbidite_mensuelle'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_rappels_vaccinaux_mensuels_d_mois
+		fromColumn: 'bi v_rappels_vaccinaux_mensuels'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_rappels_vaccinaux_mensuels_d_region
+		fromColumn: 'bi v_rappels_vaccinaux_mensuels'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_marge_mensuelle_d_mois
+		fromColumn: 'bi v_marge_mensuelle'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_marge_mensuelle_d_region
+		fromColumn: 'bi v_marge_mensuelle'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_marge_mensuelle_d_espece
+		fromColumn: 'bi v_marge_mensuelle'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_alimentation_mensuelle_d_mois
+		fromColumn: 'bi v_alimentation_mensuelle'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_alimentation_mensuelle_d_region
+		fromColumn: 'bi v_alimentation_mensuelle'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_alimentation_mensuelle_d_espece
+		fromColumn: 'bi v_alimentation_mensuelle'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_cout_alimentation_animal_d_mois
+		fromColumn: 'bi v_cout_alimentation_animal'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_cout_alimentation_animal_d_region
+		fromColumn: 'bi v_cout_alimentation_animal'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_cout_alimentation_animal_d_espece
+		fromColumn: 'bi v_cout_alimentation_animal'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_environnement_mensuel_d_mois
+		fromColumn: 'bi v_environnement_mensuel'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_environnement_mensuel_d_region
+		fromColumn: 'bi v_environnement_mensuel'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_transhumance_mensuelle_d_mois
+		fromColumn: 'bi v_transhumance_mensuelle'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_transhumance_mensuelle_d_region
+		fromColumn: 'bi v_transhumance_mensuelle'.region_origine
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_transhumance_mensuelle_d_espece
+		fromColumn: 'bi v_transhumance_mensuelle'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_ml_risque_sanitaire_d_mois
+		fromColumn: 'bi v_ml_risque_sanitaire'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_ml_risque_sanitaire_d_region
+		fromColumn: 'bi v_ml_risque_sanitaire'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_prix_reel_et_prevu_d_mois
+		fromColumn: 'bi v_prix_reel_et_prevu'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_prix_reel_et_prevu_d_espece
+		fromColumn: 'bi v_prix_reel_et_prevu'.espece
+		toColumn: 'bi d_espece'.espece
+
+	relationship rel_v_nlp_symptomes_d_mois
+		fromColumn: 'bi v_nlp_symptomes'.mois
+		toColumn: 'bi d_mois'.mois
+
+	relationship rel_v_nlp_symptomes_d_region
+		fromColumn: 'bi v_nlp_symptomes'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_nlp_resume_foyers_d_region
+		fromColumn: 'bi v_nlp_resume_foyers'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_v_ml_anomalies_gps_d_region
+		fromColumn: 'bi v_ml_anomalies_gps'.region
+		toColumn: 'bi d_region'.region
+
+	relationship rel_d_mois_d_annee
+		fromColumn: 'bi d_mois'.annee
+		toColumn: 'd_annee'.annee

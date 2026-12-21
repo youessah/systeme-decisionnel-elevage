@@ -137,6 +137,7 @@ def main():
     # ------------------------------------------------------------------ écriture (JSON imbriqué, un fichier par année)
     sortie_d = RACINE / mv["sortie"]
     sortie_d.mkdir(parents=True, exist_ok=True)
+    nn = lambda v: None if (isinstance(v, float) and np.isnan(v)) else v      # JSON strict : null et non NaN
     for an in sorted(obs["date_depart"].dt.year.unique()):
         enreg = []
         for r in obs[obs["date_depart"].dt.year == an].itertuples():
@@ -144,10 +145,10 @@ def main():
                 "id_mouvement": r.id_mouvement, "id_exploitation": r.id_exploitation, "espece": r.espece, "nb_tetes": int(r.nb_tetes),
                 "type_mouvement": r.type_mouvement, "date_depart": r.date_depart.strftime("%Y-%m-%d"),
                 "date_arrivee": r.date_arrivee.strftime("%Y-%m-%d"),
-                "origine": {"lieu": r.lieu_o, "latitude": r.lat_o, "longitude": r.lon_o},
-                "destination": {"lieu": r.lieu_d, "latitude": r.lat_d, "longitude": r.lon_d},
-                "distance_km": r.distance_km, "id_transaction": r.id_transaction})
-        (sortie_d / f"mouvements_{an}.json").write_text(json.dumps(enreg, ensure_ascii=False), encoding="utf-8")
+                "origine": {"lieu": r.lieu_o, "latitude": nn(r.lat_o), "longitude": nn(r.lon_o)},
+                "destination": {"lieu": r.lieu_d, "latitude": nn(r.lat_d), "longitude": nn(r.lon_d)},
+                "distance_km": nn(r.distance_km), "id_transaction": nn(r.id_transaction)})
+        (sortie_d / f"mouvements_{an}.json").write_text(json.dumps(enreg, ensure_ascii=False, allow_nan=False), encoding="utf-8")
     propre.to_csv(verite / "mouvements_propre.csv", index=False, encoding="utf-8")
     pd.DataFrame(etiq, columns=["table", "identifiant", "type_defaut"]).to_csv(verite / "defauts_mouvements.csv", index=False)
 
